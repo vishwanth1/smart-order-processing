@@ -31,7 +31,7 @@ public class OrderController {
     @GetMapping
     public List<Order> getOrders(){
 
-        //TODO return list of orders
+        return repository.findAll();
     }
 
 }
